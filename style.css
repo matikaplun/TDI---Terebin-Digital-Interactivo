@@ -1,0 +1,184 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #121212;
+  color: #ffffff;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  width: 90%;
+  max-width: 1000px;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #00bcd4;
+}
+
+.main-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+@media (min-width: 768px) {
+  .main-content {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+}
+
+.video-container {
+  position: relative;
+  width: 100%;
+  max-width: 640px;
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: #000;
+}
+
+video, #output-canvas {
+  width: 100%;
+  display: block;
+  transform: scaleX(-1); /* Invertir horizontalmente para corregir el efecto espejo */
+}
+
+#output-canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+}
+
+/* Estilos para la superposición del theremin */
+.theremin-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  pointer-events: none; /* Permite que los clics pasen a través de la imagen */
+  z-index: 10;
+}
+
+#theremin-image {
+  width: 95%;
+  max-height: 250px;
+  object-fit: contain;
+  margin-bottom: 0;
+}
+
+.controls {
+  width: 100%;
+  max-width: 300px;
+  padding: 20px;
+  background-color: #1e1e1e;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+#power-button {
+  padding: 15px;
+  border: none;
+  border-radius: 50%;
+  width: 100px;
+  height: 100px;
+  background-color: #333;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  margin: 0 auto;
+  display: block;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+#power-button.active {
+  background-color: #f44336;
+  box-shadow: 0 0 20px rgba(244, 67, 54, 0.7);
+}
+
+.indicators {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.indicator {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.label {
+  font-size: 14px;
+  color: #aaa;
+}
+
+.meter {
+  height: 20px;
+  background-color: #333;
+  border-radius: 10px;
+  overflow: hidden;
+  position: relative;
+}
+
+.meter::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #00bcd4, #3f51b5);
+  transition: width 0.2s ease;
+}
+
+#volume-meter::after {
+  background: linear-gradient(90deg, #00bcd4, #3f51b5);
+}
+
+#frequency-meter::after {
+  background: linear-gradient(90deg, #ff9800, #f44336);
+}
+
+.value {
+  font-size: 14px;
+  text-align: right;
+  color: #ddd;
+}
+
+.instructions {
+  margin-top: 30px;
+  padding: 20px;
+  background-color: #1e1e1e;
+  border-radius: 10px;
+}
+
+.instructions h2 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  color: #00bcd4;
+}
+
+.instructions p {
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: #ddd;
+}

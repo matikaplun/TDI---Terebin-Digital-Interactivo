@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TDI - Teremín Digital Interactivo</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.4.1/lib/p5.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.4.1/lib/addons/p5.sound.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands@0.4.1646424915/hands.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils@0.3.1640029074/camera_utils.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils@0.3.1620248257/drawing_utils.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1><strong>TDI</strong> - Teremín Digital Interactivo</h1>
+    
+    <div class="main-content">
+      <div class="video-container">
+    <video id="webcam" autoplay playsinline></video>
+    <canvas id="output-canvas"></canvas>
+    <div class="theremin-overlay">
+      <img src="theremin.svg" alt="Theremin" id="theremin-image">
+    </div>
+  </div>
+      
+      <div class="controls">
+        <button id="power-button">Encender</button>
+        <div class="indicators">
+          <div class="indicator">
+            <div class="label">Volumen</div>
+            <div class="meter" id="volume-meter"></div>
+            <div class="value" id="volume-value">0%</div>
+          </div>
+          <div class="indicator">
+            <div class="label">Frecuencia</div>
+            <div class="meter" id="frequency-meter"></div>
+            <div class="value" id="frequency-value">0 Hz</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="instructions">
+      <h2>Instrucciones</h2>
+      <p>1. Presiona el botón de encendido para activar el sonido</p>
+      <p>2. Mueve tu mano izquierda arriba y abajo para controlar el volumen</p>
+      <p>3. Mueve tu mano derecha arriba y abajo para controlar la frecuencia</p>
+    </div>
+  </div>
+  
+  <script src="sketch.js"></script>
+</body>
+</html>

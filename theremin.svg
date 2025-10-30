@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" width="800" height="300">
+  <!-- Caja del theremin -->
+  <rect x="250" y="180" width="300" height="80" fill="#c87137" stroke="#a05a2c" stroke-width="2" rx="5" ry="5"/>
+  
+  <!-- Panel de control -->
+  <rect x="300" y="220" width="200" height="30" fill="#333333" stroke="#222222" stroke-width="1"/>
+  
+  <!-- Controles (perillas) -->
+  <circle cx="330" cy="235" r="10" fill="white" stroke="#888888" stroke-width="1"/>
+  <circle cx="370" cy="235" r="10" fill="black" stroke="#888888" stroke-width="1"/>
+  <circle cx="410" cy="235" r="10" fill="black" stroke="#888888" stroke-width="1"/>
+  <circle cx="450" cy="235" r="10" fill="black" stroke="#888888" stroke-width="1"/>
+  <circle cx="490" cy="235" r="10" fill="black" stroke="#888888" stroke-width="1"/>
+  
+  <!-- Antena vertical -->
+  <line x1="550" y1="180" x2="550" y2="30" stroke="#aaaaaa" stroke-width="4"/>
+  
+  <!-- Antena de volumen (loop) -->
+  <path d="M 250 200 C 200 200, 150 220, 150 180 C 150 140, 200 160, 250 160" fill="none" stroke="#aaaaaa" stroke-width="4"/>
+</svg>
